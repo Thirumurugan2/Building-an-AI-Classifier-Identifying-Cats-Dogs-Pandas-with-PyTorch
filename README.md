@@ -272,4 +272,3 @@ Run all cells in order.
 
 ## Results
 The model reports test loss, test accuracy, confusion matrix, and example predictions.
-# Building-an-AI-Classifier-Identifying-Cats-Dogs-Pandas-with-PyTorch
